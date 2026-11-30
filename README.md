@@ -1,18 +1,28 @@
-# Mối Cam · Sàn kết nối cam sành
+# Mối Cam – bản mẫu web kết nối vườn cam sành với người mua
 
-Bản mẫu web (mobile-first) của nhóm sinh viên môn Tư duy thiết kế, UEH. Dữ liệu, tên người và đơn vị đều là giả lập.
+Dự án nhóm môn Tư duy thiết kế (UEH). Đề tài: nông hộ trồng cam sành ở Vĩnh Long.
 
-## Ba vai đăng nhập (OTP mô phỏng: 2468)
-- **Nông dân**: khai lứa cam, xem người mua phù hợp, nhận đơn, theo dõi hợp đồng và tiền về tay.
-- **Thương lái và người mua** (thương lái, vựa, bếp ăn, F&B, chế biến): xem nguồn hàng sắp chín, đăng đơn có cam kết, nộp cọc, xác nhận lần 2, lập biên bản cân, thanh toán.
-- **Hợp tác xã**: công bố giá tham chiếu (trung vị ≥3 báo giá), chỉnh tham số biên độ, xác minh người mua, sổ cọc, giám định tranh chấp, tiêu chuẩn phân loại, phát triển nguồn cầu, chế độ trình diễn.
+**Xem web:** https://haule31251570098-hash.github.io/moi-cam/
+Bản thử: đăng nhập bằng số điện thoại bất kỳ (đủ 10 số), mã xác nhận là `123456`.
 
-## Cơ chế chính
-- Cam kết sản lượng có dung sai, phân loại theo bảng tiêu chuẩn HTX (Loại 1 ≥70 mm, Loại 2 60–<70 mm, Dạt 50–<60 mm, Bỏ <50 mm), lấy mẫu 3 sọt/tấn, HTX giám định lại.
-- Biên độ giá: `B(vùng, mùa, T) = phân vị 80 của |ΔP trong T ngày|`, dữ liệu cùng vùng, cùng mùa, 2 năm; thiếu 60 quan sát thì dùng cấp tỉnh; làm tròn 0,5%, giới hạn 3–20%. Đơn ≤3 ngày chốt giá cứng.
-- Cọc: người mua 10/5/3% theo hạng; thành viên HTX được HTX bảo lãnh, ngoài HTX cọc 3%. Hủy trước xác nhận lần 2 mất 30%, sau đó mất 100%, đã hái thêm công hái. Lý do hợp lệ (vượt biên độ, bất khả kháng) không phạt.
-- Tiền cọc thật do ngân hàng/tổ chức trung gian thanh toán được cấp phép hoặc HTX giữ; web chỉ hiển thị trạng thái.
-- Tiền về tay (ước tính) = tổng (kg từng loại × giá loại đó) − chi phí nông dân phải lo (công hái 600 đ/kg, xe 300 đ/kg nếu đơn ghi nông dân lo). Ước tính theo tỷ lệ loại nông dân khai; tiền thật tính theo biên bản cân. Đơn mua xô tính trên cả vườn; đơn mua lựa chỉ tính các loại đơn mua, phần còn lại của lứa bán cho đơn khác. Cọc là tiền của người mua, trừ vào phần người mua còn phải trả, không trừ vào tiền của nông dân.
+## Vấn đề (HMW)
 
-## Chạy
-Mở `index.html` hoặc bật GitHub Pages (nhánh `main`, thư mục gốc). Không cần cài đặt.
+Làm sao chúng ta có thể giúp nông hộ trồng cam sành ở Vĩnh Long kết nối với nhiều người mua nông sản và chốt rõ thỏa thuận trước khi hái, để hạn chế bị ép giá và chủ động được doanh thu?
+
+## Các trang
+
+| Khu | Trang | Ảnh |
+|---|---|---|
+| Đăng nhập | Đăng nhập bằng số điện thoại, nhập mã, tạo tài khoản (nhà vườn hoặc người mua) | L1–L5 |
+| Người mua | Trang chủ theo loại cam, chi tiết vườn, đặt hẹn mua, gửi lời chào mua, chat, phiếu chốt, đơn và hẹn | M1–M11 |
+| Nhà vườn | Vườn tôi, so sánh lời chào mua theo tiền cầm về, ghi phun thuốc và bón phân, đăng vườn 3 bước, đơn và hẹn, tin nhắn | N1–N10 |
+| Quy định | Danh sách và 10 trang: bàn bạc, ký phiếu chốt, xác nhận lần 2, ngày cắt, tiền cọc, bỏ kèo, cách ly thuốc, sự cố, tranh chấp, căn cứ pháp lý | Q00–Q10 |
+
+Ảnh từng trang nằm trong thư mục [`anh/`](anh/), ảnh tổng quan trong [`anh/tong-quan/`](anh/tong-quan/).
+
+## Lưu ý
+
+- Đây là bản mẫu để thử nghiệm với người dùng, không có máy chủ, không gửi tin nhắn hay nhận tiền thật.
+- Tên người, vườn, giá, chi phí công hái và xe đều là số mẫu. Ảnh vườn là ảnh minh họa.
+- Mức cọc 15% và các mốc thời gian (48 giờ, 24 giờ, 12 giờ, 3 giờ) là giả định thiết kế, cần kiểm chứng khi thử nghiệm.
+- Mối Cam không định giá và không giữ tiền cọc. Căn cứ pháp lý xem trang Quy định số 10 trong web.
