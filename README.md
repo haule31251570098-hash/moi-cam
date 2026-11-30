@@ -25,6 +25,7 @@ Làm sao chúng ta có thể giúp nông hộ trồng cam sành ở Vĩnh Long k
 
 - Ảnh tải lên được nén và lưu trong trình duyệt của máy đang dùng (localStorage). Người mua và nhà vườn thấy cùng ảnh khi chuyển vai trên cùng một máy; máy khác sẽ không thấy vì bản mẫu chưa có máy chủ.
 - Đây là bản mẫu để thử nghiệm với người dùng, không có máy chủ, không gửi tin nhắn hay nhận tiền thật.
-- Tên người, vườn, giá, chi phí công hái và xe đều là số mẫu. Ảnh vườn là ảnh minh họa.
+- Tên người, vườn, giá, chi phí công hái và xe đều là số mẫu.
+- Ảnh vườn và trái trong thư mục `hinh/` do nhóm sưu tầm làm ảnh mẫu (một số ảnh có logo nguồn như cayxanhgianguyen.com, giữ nguyên logo). Ảnh giấy VietGAP là ảnh mẫu đã làm mờ thông tin đơn vị, không phải giấy của vườn trong web.
 - Mức cọc 15% và các mốc thời gian (48 giờ, 24 giờ, 12 giờ, 3 giờ) là giả định thiết kế, cần kiểm chứng khi thử nghiệm.
 - Mối Cam không định giá và không giữ tiền cọc. Căn cứ pháp lý xem trang Quy định số 10 trong web.
