@@ -16,12 +16,14 @@ Làm sao chúng ta có thể giúp nông hộ trồng cam sành ở Vĩnh Long k
 | Đăng nhập | Đăng nhập bằng số điện thoại, nhập mã, tạo tài khoản (nhà vườn hoặc người mua) | L1–L5 |
 | Người mua | Trang chủ theo loại cam, chi tiết vườn, đặt hẹn mua, gửi lời chào mua, chat, phiếu chốt, đơn và hẹn | M1–M11 |
 | Nhà vườn | Vườn tôi, so sánh lời chào mua theo tiền cầm về, ghi phun thuốc và bón phân, đăng vườn 3 bước, đơn và hẹn, tin nhắn | N1–N10 |
+| Ảnh thật | Nhà vườn tải ảnh vườn, ảnh trái theo loại, ảnh giấy chứng nhận, ảnh nhãn chai thuốc; người mua thấy trên thẻ vườn và trang chi tiết, bấm để phóng to; gửi ảnh trong chat | A1–A8 |
 | Quy định | Danh sách và 10 trang: bàn bạc, ký phiếu chốt, xác nhận lần 2, ngày cắt, tiền cọc, bỏ kèo, cách ly thuốc, sự cố, tranh chấp, căn cứ pháp lý | Q00–Q10 |
 
 Ảnh từng trang nằm trong thư mục [`anh/`](anh/), ảnh tổng quan trong [`anh/tong-quan/`](anh/tong-quan/).
 
 ## Lưu ý
 
+- Ảnh tải lên được nén và lưu trong trình duyệt của máy đang dùng (localStorage). Người mua và nhà vườn thấy cùng ảnh khi chuyển vai trên cùng một máy; máy khác sẽ không thấy vì bản mẫu chưa có máy chủ.
 - Đây là bản mẫu để thử nghiệm với người dùng, không có máy chủ, không gửi tin nhắn hay nhận tiền thật.
 - Tên người, vườn, giá, chi phí công hái và xe đều là số mẫu. Ảnh vườn là ảnh minh họa.
 - Mức cọc 15% và các mốc thời gian (48 giờ, 24 giờ, 12 giờ, 3 giờ) là giả định thiết kế, cần kiểm chứng khi thử nghiệm.
