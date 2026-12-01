@@ -17,7 +17,7 @@ Làm sao chúng ta có thể giúp nông hộ trồng cam sành ở Vĩnh Long k
 | Người mua | Trang chủ theo loại cam, chi tiết vườn (ảnh và giấy lướt ngang), chat với nhà vườn, phiếu chốt hai bên cùng nhập, đơn hàng | M1–M9 |
 | Nhà vườn | Trang chủ có danh sách người muốn mua, chi tiết người mua, chat để thỏa thuận, phiếu chốt nhà vườn nhập, đăng vườn, tải giấy chứng nhận | N1–N11 |
 | Ảnh thật | Nhà vườn tải ảnh vườn, ảnh trái theo loại, ảnh giấy chứng nhận, người mua thấy trên thẻ vườn và trang chi tiết, bấm để phóng to; gửi ảnh trong chat | A1–A8 |
-| Giao dịch | Đề nghị sửa phiếu, nhà vườn xác nhận đã nhận cọc, bấm Đã giao hàng xong, đánh giá sao; quá hạn 48 giờ thì web nhắn mối dự phòng; trang Tôi, đăng xuất | F1–F10 |
+| Giao dịch | Đề nghị sửa phiếu, nhà vườn xác nhận đã nhận cọc, bấm Đã giao hàng xong, đánh giá sao; quá hạn 48 giờ thì phiếu hủy, những người còn trong danh sách người muốn mua vẫn thấy vườn; trang Tôi, đăng xuất | F1–F10 |
 | Quy định | Danh sách và 10 trang: bàn bạc, ký phiếu chốt, xác nhận lần 2, ngày cắt, tiền cọc, bỏ kèo, cách ly thuốc, sự cố, tranh chấp, căn cứ pháp lý | Q00–Q10 |
 
 Ảnh từng trang nằm trong thư mục [`anh/`](anh/), ảnh tổng quan trong [`anh/tong-quan/`](anh/tong-quan/).
